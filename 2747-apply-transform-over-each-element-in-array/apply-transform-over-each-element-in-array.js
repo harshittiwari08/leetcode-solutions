@@ -4,9 +4,9 @@
  * @return {number[]}
  */
 var map = function(arr, fn) {
-    let temp = [];
-    for(let i=0; i< arr.length; i++){
-        temp.push(fn(arr[i], i));
-    }
-    return temp;
+    let res = [];
+    for(let i=0; i< arr.length; i++)
+        res[i] = fn(arr[i], i);
+
+    return res; 
 };
