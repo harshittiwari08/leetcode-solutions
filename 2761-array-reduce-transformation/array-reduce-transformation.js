@@ -5,11 +5,13 @@
  * @return {number}
  */
 var reduce = function(nums, fn, init) {
-    if(nums.length == 0)
+    if(nums.length === 0)
         return init;
-    let temp = init;
-    for(let i =0; i< nums.length; i++){
-        temp = fn(temp,nums[i],i);
-    }
-    return temp;
+    else{
+
+            for(let i = 0; i < nums.length; i++){
+                init = fn(init,nums[i]);
+            }
+            return init;
+        }
 };
