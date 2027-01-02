@@ -6,7 +6,7 @@ class Solution {
         for(int i = 0; i< s.length(); i++){
             arr[s.charAt(i) - 'a'] += 1;
         }
-        for(int i = 0; i< s.length(); i++){
+        for(int i = 0; i< t.length(); i++){
             if(arr[t.charAt(i) - 'a'] > 0)
                 arr[t.charAt(i) - 'a'] -= 1;
             else
